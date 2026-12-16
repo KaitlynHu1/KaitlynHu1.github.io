@@ -290,6 +290,43 @@ section { padding-top: 72px; }
 .fit-text { margin-top: 20px; max-width: 34em; }
 .fit-actions { padding-top: 24px; }
 
+/* Role fit page: proof row and three strengths */
+.proof-grid { display: grid; gap: 40px; padding-top: 24px; }
+.proof img { width: 100%; aspect-ratio: 16 / 10; object-fit: cover; border: 1px solid var(--rule); }
+.proof img.contain { object-fit: contain; background: #fff; }
+.proof h3 { font-size: var(--t-m); margin-top: 16px; }
+.proof p { margin-top: 8px; }
+.proof-quote { margin: 0; display: flex; flex-direction: column; justify-content: center; gap: 12px; padding: 24px; background: var(--surface); border: 1px solid var(--rule); font-size: var(--t-s); line-height: 1.5; }
+.proof-quote p { margin: 0; }
+.strengths { display: grid; gap: 32px; padding-top: 24px; }
+.strength { border-top: 1px solid var(--ink); padding-top: 20px; }
+.strength h3 { font-size: var(--t-m); }
+.strength ul { margin: 12px 0 0; padding-left: 1.2em; }
+.strength li + li { margin-top: 10px; }
+
+/* Writing sample page (commentary.html): one readable column, like a printed client note */
+.commentary { max-width: 40em; padding: 40px 0 16px; }
+.commentary h1 { font-size: var(--t-l); letter-spacing: -0.02em; margin-top: 8px; }
+.commentary h2 { font-size: var(--t-m); margin-top: 40px; }
+.commentary p, .commentary ol { margin-top: 14px; }
+.commentary ol { padding-left: 1.3em; }
+.commentary ol li + li { margin-top: 12px; }
+.c-label { color: var(--muted); font-size: var(--t-xs); }
+.c-byline { font-weight: 600; margin-top: 16px; }
+.c-disclaimer { color: var(--muted); font-size: var(--t-xs); margin-top: 4px; }
+.c-takeaways { margin-top: 32px; padding: 20px 24px; background: var(--surface); }
+.c-takeaways h2 { margin-top: 0; }
+.c-takeaways ul { margin: 12px 0 0; padding-left: 1.2em; }
+.c-takeaways li + li { margin-top: 8px; }
+.c-chart { margin: 24px 0 8px; }
+.c-chart img { width: 100%; border: 1px solid var(--rule); }
+.c-chart figcaption { margin-top: 10px; color: var(--muted); font-size: var(--t-xs); }
+.c-note { margin-top: 40px; padding-top: 16px; border-top: 1px solid var(--rule); color: var(--muted); font-size: var(--t-xs); }
+.c-back a { display: inline-block; padding: 11px 0; }
+/* Intro on the role page: Kaitlyn's own four paragraphs */
+.hook p { font-size: var(--t-s); margin-top: 14px; max-width: 38em; }
+.hook p:first-child { font-size: var(--t-m); line-height: 1.45; margin-top: 20px; }
+
 /* Page title for inner pages */
 .page-title { padding-top: 40px; }
 .page-title h1 { font-size: var(--t-l); letter-spacing: -0.02em; }
@@ -420,6 +457,9 @@ section { padding-top: 72px; }
   .hero { grid-template-columns: 1fr 1.25fr; align-items: end; gap: 56px; }
   .facts { grid-template-columns: repeat(3, 1fr); gap: 24px; }
   .facts dd { font-size: var(--t-s); }
+  /* Three across only when each column has room; tablets keep one column */
+  .proof-grid { grid-template-columns: repeat(3, 1fr); gap: 32px; }
+  .strengths { grid-template-columns: repeat(3, 1fr); gap: 40px; }
 }
 
 /* Print / Save as PDF: only the résumé sheet, on one letter page */
