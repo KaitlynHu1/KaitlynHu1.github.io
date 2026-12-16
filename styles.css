@@ -273,6 +273,23 @@ section { padding-top: 72px; }
 .study-charts figcaption { margin-top: 10px; color: var(--muted); font-size: var(--t-xs); line-height: 1.55; max-width: 36em; }
 .study-charts figcaption strong { color: var(--ink); font-weight: 600; }
 
+/* Role fit page (cibc.html): each row pairs a duty from the posting with matching work */
+.fit-facts { display: grid; gap: 12px; margin-top: 28px; padding: 20px; background: var(--surface); }
+.fit-facts dt { color: var(--muted); font-size: var(--t-xs); }
+.fit-facts dd { margin: 0; }
+.fit-list { list-style: none; margin: 0; padding: 0; border-top: 1px solid var(--ink); }
+.fit-row { display: grid; gap: 12px; padding: 28px 0; border-bottom: 1px solid var(--rule); }
+.fit-row h3 { font-size: var(--t-m); }
+.fit-row ul { margin: 0; padding-left: 1.2em; }
+.fit-row li + li { margin-top: 8px; }
+.fit-proof { display: flex; flex-wrap: wrap; gap: 4px 24px; margin-top: 12px; }
+.fit-proof a { display: inline-block; padding: 11px 0; }
+.fit-chart { margin: 20px 0 0; }
+.fit-chart img { width: 100%; max-width: 640px; border: 1px solid var(--rule); }
+.fit-chart figcaption { margin-top: 10px; color: var(--muted); font-size: var(--t-xs); }
+.fit-text { margin-top: 20px; max-width: 34em; }
+.fit-actions { padding-top: 24px; }
+
 /* Page title for inner pages */
 .page-title { padding-top: 40px; }
 .page-title h1 { font-size: var(--t-l); letter-spacing: -0.02em; }
@@ -391,6 +408,8 @@ section { padding-top: 72px; }
   .about-head { grid-template-columns: 320px 1fr; gap: 56px; }
   .photo-grid { grid-template-columns: 1fr 1fr; gap: 32px 40px; }
   .study-charts { grid-template-columns: 1fr 1fr; gap: 32px; }
+  .fit-facts { grid-template-columns: repeat(3, 1fr); gap: 24px; }
+  .fit-row { grid-template-columns: 1fr 2fr; gap: 40px; }
   .photo-podcast { grid-column: 1; grid-row: 1 / span 2; }
   .photo-kri { grid-column: 2; grid-row: 1; }
   .photo-team { grid-column: 2; grid-row: 2; }

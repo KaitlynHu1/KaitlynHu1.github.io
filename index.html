@@ -41,7 +41,7 @@
       </figure>
       <div class="hero-text">
         <h1>Kaitlyn Hu</h1>
-        <p class="role">Aiming for corporate finance: FP&amp;A or risk management</p>
+        <p class="role">Building a career in financial services</p>
         <!-- From Kaitlyn's Oct 29 build prompt, in her words -->
         <p class="lede">Junior at UMass Amherst’s Commonwealth Honors College, double majoring in managerial economics and psychology with a business minor.</p>
         <dl class="facts">
@@ -183,7 +183,7 @@
       </ul>
     </section>
 
-    <!-- PROJECTS: from "Technical Project Experience" on the résumé -->
+    <!-- PROJECTS: kept in step with projects.html (updated Dec 16) -->
     <section id="projects" aria-labelledby="projects-h">
       <div class="section-head">
         <h2 id="projects-h">Projects</h2>
@@ -195,39 +195,60 @@
             <summary>
               <span class="org">Economics Statistics</span>
               <span class="title">Caffeine use among college students and its impact on health</span>
-              <span class="result">Spreadsheet modeling and data analysis in Excel, Power BI and SAS.</span>
+              <span class="result">Statistical analysis, spreadsheet modeling and databases in Excel, Power BI, SAS, SQL and R.</span>
               <span class="toggle" aria-hidden="true"></span>
             </summary>
             <div class="body">
               <ul>
-                <li data-tools="excel dataanalysis">Gained expertise in spreadsheet modeling and data analysis in Microsoft Excel.</li>
-                <li data-tools="dataanalysis">Researched, cleaned, and analyzed datasets on caffeine use amongst college students and impact on health.</li>
-                <li data-tools="excel powerbi vlookup">Utilized Excel tools such as VLOOKUP and Microsoft Power BI.</li>
-                <li data-tools="sas dataanalysis">Utilized SAS scripting tools to create mosaic graphs and histograms, strengthening data analysis and management skills.</li>
-                <li data-tools="leadership">Assumed leadership duties with collaborative team skills.</li>
+                <!-- Two overlapping economics statistics courses (Kaitlyn confirmed Dec 16); bullets from her résumé and the two course descriptions -->
+                <li data-tools="excel dataanalysis">Built spreadsheet models in Microsoft Excel to clean, organize and analyze a dataset on caffeine use among college students and its effect on health.</li>
+                <li data-tools="dataanalysis">Applied descriptive statistics, sampling, estimation and hypothesis testing to draw conclusions about a population from sample data, the same reasoning used to judge whether a trend in business data is real.</li>
+                <li data-tools="excel powerbi vlookup">Used Excel tools such as VLOOKUP, along with Microsoft Power BI, to summarize results and build clear visual displays for decision-making.</li>
+                <li data-tools="sas dataanalysis">Wrote SAS scripts to create mosaic plots and histograms, and learned to spot misleading charts and misused summary numbers.</li>
+                <li data-tools="dataanalysis">Created and queried relational databases with SQL in DB Browser for SQLite, and processed and analyzed data in R.</li>
+                <li data-tools="leadership">Worked in a team-based learning group: prepared independently before class, solved exercises and mini projects with the team, and took on leadership duties.</li>
               </ul>
               <ul class="tags" aria-label="Tools used">
                 <li data-tools="excel">Excel</li>
                 <li data-tools="powerbi">Power BI</li>
                 <li data-tools="sas">SAS</li>
+                <li>SQL (SQLite)</li>
+                <li data-tools="r">R</li>
               </ul>
             </div>
           </details>
         </li>
-        <li id="proj-psych" class="item" data-tools="r dataanalysis">
+        <li id="proj-psych" class="item" data-tools="r dataanalysis leadership">
           <details>
             <summary>
               <span class="org">Psychology Statistics</span>
-              <span class="title">Statistical testing in RStudio</span>
-              <span class="result">Pearson’s r, correlation tests and t-tests.</span>
+              <span class="title">How exposure to different body types affects body confidence and mood</span>
+              <span class="result">A two-condition group experiment with 38 participants, analyzed with independent-samples t-tests in RStudio.</span>
               <span class="toggle" aria-hidden="true"></span>
             </summary>
             <div class="body">
+              <!-- Group project; numbers from the team's Results and Discussion. Kaitlyn approved the wording Dec 16 -->
               <ul>
-                <li data-tools="r dataanalysis">Utilized RStudio to analyze datasets and identify Pearson’s r, correlation tests, and t-tests.</li>
+                <li data-tools="leadership">Worked with my research team to design and run an experiment testing whether viewing healthy or unhealthy body images changes how people rate their own body confidence and mood.</li>
+                <li data-tools="r dataanalysis">Collected self-report data through a Google Forms survey and analyzed it in RStudio with independent-samples t-tests and effect sizes (Cohen’s d). In the course, I also ran Pearson’s r, correlation tests, regression and multi-factor ANOVA with interaction effects.</li>
+                <li data-tools="dataanalysis">Found no significant effect on body confidence (<span class="num">t(31.95) = −0.94, p = .36, d = −0.32</span>) or on mood (<span class="num">t(35.70) = 1.23, p = .23, d = 0.40</span>), so neither hypothesis was supported.</li>
+                <li data-tools="dataanalysis">Assessed what limits confidence in the results: a small sample with low statistical power, possible self-report bias, and a sample that was mostly UMass students, 76% White and 76% female. Proposed a larger, broader follow-up study.</li>
+                <li data-tools="dataanalysis">Wrote an APA-style report with my group, presenting the results with figures and turning the statistical output into clear written conclusions.</li>
               </ul>
+              <!-- The team's original R charts, cropped to the plot area -->
+              <div class="study-charts">
+                <figure>
+                  <img src="./psych-body-confidence.png" width="530" height="410" loading="lazy" alt="Bar chart of average body confidence on a 0 to 5 scale: about 2.9 for the healthy condition and about 3.2 for the unhealthy condition">
+                  <figcaption><strong>Figure 1. Body confidence by condition.</strong> Average body confidence was slightly higher after viewing unhealthy body images (M = 3.24) than healthy ones (M = 2.90), but the difference was not statistically significant.</figcaption>
+                </figure>
+                <figure>
+                  <img src="./psych-mood.png" width="460" height="355" loading="lazy" alt="Bar chart of average mood on a 0 to 5 scale: about 3.6 for the healthy condition and about 3.2 for the unhealthy condition">
+                  <figcaption><strong>Figure 2. Mood by condition.</strong> Average mood was slightly higher after viewing healthy body images (M = 3.62) than unhealthy ones (M = 3.24), but the difference was not statistically significant.</figcaption>
+                </figure>
+              </div>
               <ul class="tags" aria-label="Tools used">
                 <li data-tools="r">R (RStudio)</li>
+                <li>Google Forms</li>
               </ul>
             </div>
           </details>
@@ -247,6 +268,7 @@
           <p class="sub">Managerial Economics (BS) and Psychology (BA). Minor: Business. Expected <time datetime="2028-05">May 2028</time>.</p>
         </div>
         <ul class="plain-list">
+          <li>GPA <span class="num">3.98</span></li>
           <li>Chancellor’s Award</li>
           <li>Dean’s List <span class="muted">Fall 2024, Spring 2025, Fall 2025, Spring 2026</span></li>
           <li>Relevant coursework <span class="muted">Microeconomics (econometrics), Macroeconomics, Financial Accounting (financial statement analysis), Statistics, Operational Management</span></li>
